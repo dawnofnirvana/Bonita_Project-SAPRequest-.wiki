@@ -1,5 +1,5 @@
-. application and process, see [file](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/blob/master/Ultimate_guide_to_BPMN2_070819%20(1).pdf) about BPMN attached and learn how to draw the workflow graph
-. [business variable, business data model]()
-. [connectors]()
-. [organizations and actors]()
-. environments
+* application and process, see [file](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/blob/master/Ultimate_guide_to_BPMN2_070819%20(1).pdf) about BPMN attached and learn how to draw the workflow graph
+* [business variable, business data model]()
+* [connectors]()
+* [organizations and actors]()
+* environments
