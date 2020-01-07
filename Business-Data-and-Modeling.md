@@ -3,4 +3,4 @@
 And it has to be bind with a BDM. 
 * The Bonita studio generates corresponding Java Classes to represent the models, and the data is persisted into the database automatically.
 <br/>
-_The BDM access control is only available in the enterprise edition_
+*The BDM access control is only available in the enterprise edition*
