@@ -1,4 +1,4 @@
-** Gateway type:
+#  Gateway type: 
 * Parallel gateway(plus sign:+): It's been used to visualize the concurrent
 execution of activities. The process split into multiple paths, and finally,
 they will join together at another parallel gateway. 
