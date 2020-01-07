@@ -1,6 +1,6 @@
 Before getting started, get ready for the prerequisites: Java, Database(just fundament like Java syntax and SQL )
 
-Read this [Getting Started Tutorial](https://documentation.bonitasoft.com/bonita/7.10/_getting-started-tutorial) and follow the steps to know the basic structure of Bonita. To simplify the learning we can see the [key concept]()
+Read this [Getting Started Tutorial](https://documentation.bonitasoft.com/bonita/7.10/_getting-started-tutorial) and follow the steps to know the basic structure of Bonita. To simplify the learning we can see the [key concept](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Key-Concepts)
 
 
 The standard workflow would be to:
