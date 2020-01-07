@@ -4,7 +4,7 @@ Read this [Getting Started Tutorial](https://documentation.bonitasoft.com/bonita
 
 
 The standard workflow would be to:
-.Create the [Business Data Model]()
+.Create the [Business Data Model](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Business-Data-and-Modeling)
 .Add business variables to the process definition
 .Generate contracts based on business variables
 .Generate Bonita forms based on contracts
